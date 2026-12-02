@@ -1,8 +1,9 @@
 ## Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" height="25" width="25" >
+**PhD in Computer Science** from [Ecole Centrale de Lyon](https://www.ec-lyon.fr/) 🇫🇷 - thesis on *representation learning* for robotic applications 🎓.\
 Graduate of **[Institut National des Sciences Appliquées de Rennes](https://www.insa-rennes.fr/)** 🇫🇷 - Major in **Computer Science and AI** 🎓.
 
 ### 🤓 About Me:
-- 💼 I'm a **fourth year PhD student** working on *representation learning* for robotic applications at [Ecole Centrale de Lyon](https://www.ec-lyon.fr/) 🇫🇷
+- 💼 I'm a **Research AI Engineer for Robotics** at [Enactic](https://enactic.ai/) (Reazon Holdings) 🇯🇵
 - 🌱 I’m interested in self-supervised learning, representation learning, object-centric representation and robotics systems.
 - 📫 Reach me at: **alexandre-chapin@ec-lyon.fr**
 
@@ -48,8 +49,3 @@ Graduate of **[Institut National des Sciences Appliquées de Rennes](https://www
 ## 📈 Github stats :
 ![Alexcbb's GitHub stats](https://github-readme-stats.vercel.app/api?username=alexcbb&show_icons=true&theme=dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alexcbb&size_weight=0.5&count_weight=0.5&theme=dark&layout=compact&hide=Jupyter%20Notebook)
-
-
-
- 
-
